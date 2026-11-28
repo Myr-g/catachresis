@@ -1,0 +1,90 @@
+/*---- Community Landing Page ----*/
+.community {
+  width: 100%;
+  max-width: 1100px;
+  min-height: 100vh;
+
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Header */
+.community-header {
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.community-header h1 {
+  margin: 0;
+
+  color: var(--text-main);
+
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.community-header p {
+  font-size: 1rem;
+}
+
+/* Card Layout */
+.community-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Cards */
+.community-card {
+  background: var(--bg-paper);
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  padding: 1.75rem;
+
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+
+  cursor: pointer;
+}
+
+.community-card:hover {
+  transform: translateY(-2px);
+
+  border-color: var(--text-muted);
+
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Typography */
+.community-card h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.community-card .description {
+  margin-bottom: 1rem;
+}
+
+/* Details List */
+.details {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.details li {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}

@@ -131,6 +131,8 @@ export default function StoryEditor({ story, setStory })
         a.click();
 
         setTimeout(() => URL.revokeObjectURL(url), 100);
+
+        setShowDownloadMenu(false);
     }
 
     async function pdfDownload()
@@ -152,6 +154,8 @@ export default function StoryEditor({ story, setStory })
         a.click();
 
         setTimeout(() => URL.revokeObjectURL(url), 100);
+
+        setShowDownloadMenu(false);
     }
 
     if(!story) 
@@ -162,7 +166,7 @@ export default function StoryEditor({ story, setStory })
     return (
         <div className="writing-workspace">
             <div className="workspace-header">
-                <Link href={"/"} className="back-button">
+                <Link href="/" className="back-button">
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
                         <path d="M0 0h24v24H0z" fill="none" />
 	                    <path fill="currentColor" d="M16.62 2.99a1.25 1.25 0 0 0-1.77 0L6.54 11.3a.996.996 0 0 0 0 1.41l8.31 8.31c.49.49 1.28.49 1.77 0s.49-1.28 0-1.77L9.38 12l7.25-7.25c.48-.48.48-1.28-.01-1.76" />
@@ -212,10 +216,10 @@ export default function StoryEditor({ story, setStory })
                     <div className="story-settings-item">
                         <label>Prompt</label>
                         <div className="prompt-type-toggle">
-                            <button className={story.promptType === "none" ? "prompt-type active" : "prompt-type"} onClick={() => updatePromptType("none")}>None</button>
-                            <button className={story.promptType === "template" ? "prompt-type active" : "prompt-type"} onClick={() => updatePromptType("template")}>Template</button>
-                            <button className={story.promptType === "challenge" ? "prompt-type active" : "prompt-type"} onClick={() => updatePromptType("challenge")}>Challenge</button>
-                            <button className={story.promptType === "community" ? "prompt-type active" : "prompt-type"} onClick={() => updatePromptType("community")}>Community</button>
+                            <button className={story.promptType === "none" ? "prompt-type active" : "prompt-type"} onClick={() => updatePromptType("none")} disabled={story.promptLocked}>None</button>
+                            <button className={story.promptType === "template" ? "prompt-type active" : "prompt-type"} onClick={() => updatePromptType("template")} disabled={story.promptLocked}>Template</button>
+                            <button className={story.promptType === "challenge" ? "prompt-type active" : "prompt-type"} onClick={() => updatePromptType("challenge")} disabled={story.promptLocked}>Challenge</button>
+                            <button className={story.promptType === "community" ? "prompt-type active" : "prompt-type"} onClick={() => updatePromptType("community")} disabled={story.promptLocked}>Community</button>
                         </div>
                     </div>
                 </div>
@@ -224,7 +228,7 @@ export default function StoryEditor({ story, setStory })
             {story.promptType !== "none" && (
                 <div className="workspace-prompt">
                     <h3 className="prompt-text">{story.prompt}</h3>
-                    <button  className="regenerate-prompt" type="button" title="Prompt is locked once you begin writing." onClick={() => updatePrompt(story.promptType)} disabled={story.promptLocked}>
+                    <button className="regenerate-prompt" type="button" title="Prompt is locked once you begin writing." onClick={() => updatePrompt(story.promptType)} disabled={story.promptLocked}>
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
 	                        <path d="M0 0h24v24H0z" fill="none" />
 	                        <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5">
