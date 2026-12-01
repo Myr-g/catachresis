@@ -11,7 +11,7 @@ export default function Community()
       </section>
 
       <div className="community-cards">
-        <Link href="" className="community-card">
+        <Link href="/community/writing_workshop" className="community-card">
           <h2>Writing Workshop</h2>
           <p className="description">Post writing anonymously and receive constructive feedback from other writers.</p>
           <ul className="details">
