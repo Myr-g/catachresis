@@ -1,0 +1,109 @@
+/*---- Workshop Story ----*/
+.workshop-story {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+/*---- Story ----*/
+.story-panel {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  max-width: 1100px;
+
+  padding: 3rem 4rem 5rem;
+  padding-right: 400px;
+}
+
+.workshop-story-header {
+  display: flex;
+  align-items: center;
+  vertical-align: middle;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.back-button {
+  background: none;
+  border: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--text-muted);
+
+  padding: 0;
+  margin: 0;
+
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background: none;
+  color: var(--text-main);
+  transform: translateX(-2px);
+}
+
+.workshop-story-title {
+  font-size: 2.3rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+
+  color: var(--text-main);
+}
+
+.workshop-story-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.workshop-story-tag {
+  padding: 0.3rem 0.75rem;
+
+  border: 1px solid var(--border);
+  border-radius: 999px;
+
+  background: transparent;
+
+  font-size: 0.82rem;
+  color: var(--text-muted);
+
+  white-space: nowrap;
+}
+
+.story-expiration {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.authors-note {
+  margin-bottom: 2.5rem;
+  padding: 1rem 1.25rem;
+
+  border-left: 2px solid var(--border);
+
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.workshop-story-content {
+  color: var(--text-main);
+
+  font-size: 1.05rem;
+  line-height: 1.95;
+
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.workshop-story-content p {
+  margin: 0 0 1.75rem;
+}
