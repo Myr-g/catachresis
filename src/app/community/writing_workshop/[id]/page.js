@@ -22,7 +22,7 @@ export default function WorkshopStory()
                 <div className="review-comments"></div>
 
                 <div className="review-form">
-                    <textarea className="review-input" maxlength="2000" placeholder="Enter your feedback here..."></textarea>
+                    <textarea className="review-input" maxLength="2000" placeholder="Enter your feedback here..."></textarea>
                     <div className="review-actions">
                         <button className="review-submit">Post</button>
                     </div>
