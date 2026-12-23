@@ -16,7 +16,6 @@ export default function WorkshopStoryPanels()
         }
     });
     
-
     return(
         <>
             <div className="workshop-story-header">
